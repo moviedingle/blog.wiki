@@ -8,4 +8,9 @@ Welcome to the blog wiki!
 
 "GitHub":https://github.com/
 
+{123Movies https://123moviesbiz.com/}
+
 [123Movies https://123moviesbiz.com/]
+[123Movieshttps://123moviesbiz.com/]
+[https://123moviesbiz.com/123Movies]
+[https://123moviesbiz.com/ 123Movies]
